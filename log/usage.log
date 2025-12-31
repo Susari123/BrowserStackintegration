@@ -10209,3 +10209,217 @@
 2025-11-06 09:18:59 - [32minfo[39m: Local binary stopped
 2025-11-06 09:18:59 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
 2025-11-06 09:18:59 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-11-06 09:23:00 - [32minfo[39m: Reading configs from C:\Users\sksusari\playwright-browserstac\browserstack.yml
+2025-11-06 09:23:00 - [32minfo[39m: Log Directory has been set to C:\Users\sksusari\playwright-browserstac\log
+2025-11-06 09:23:00 - [32minfo[39m: Log Directory has been set to C:\Users\sksusari\playwright-browserstac\log
+2025-11-06 09:23:00 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test tests/NewCharge.spec.ts
+2025-11-06 09:23:00 - [32minfo[39m: SDK run started with id: 50c2af2c-9c12-4f5a-9dd9-5ca5dee75889
+2025-11-06 09:23:00 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test tests/NewCharge.spec.ts
+2025-11-06 09:23:00 - [32minfo[39m: SDK run started with id: 50c2af2c-9c12-4f5a-9dd9-5ca5dee75889
+2025-11-06 09:23:02 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-11-06 09:23:02 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-11-06 09:23:02 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-11-06 09:23:02 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-11-06 09:23:03 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe,sdk'
+2025-11-06 09:23:03 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe,sdk'
+2025-11-06 09:23:04 - [32minfo[39m: [BrowserstackCLI] CLI params loaded: {"id":"92886a18-7794-4aa2-8289-4eefd292f700","listen":"127.0.0.1:5400","port":"5400"}
+2025-11-06 09:23:04 - [32minfo[39m: [BrowserstackCLI] CLI params loaded: {"id":"92886a18-7794-4aa2-8289-4eefd292f700","listen":"127.0.0.1:5400","port":"5400"}
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] Initialized gRPC client with bin session id: 92886a18-7794-4aa2-8289-4eefd292f700 and listen address: 127.0.0.1:5400
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] startBinSession: Calling startBinSession
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] setCliArgs: cliArgs=["playwright","test","tests/NewCharge.spec.ts"], parsedConfig=[]
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] Initialized gRPC client with bin session id: 92886a18-7794-4aa2-8289-4eefd292f700 and listen address: 127.0.0.1:5400
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] startBinSession: Calling startBinSession
+2025-11-06 09:23:04 - [32minfo[39m: [GrpcClient] setCliArgs: cliArgs=["playwright","test","tests/NewCharge.spec.ts"], parsedConfig=[]
+2025-11-06 09:23:05 - [32minfo[39m: [GrpcClient] StartBinSession successful
+2025-11-06 09:23:05 - [32minfo[39m: [GrpcClient] StartBinSession successful
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] setCliArgs: cliArgs=["playwright","test","tests/NewCharge.spec.ts"]
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] setCliArgs: cliArgs=["playwright","test","tests/NewCharge.spec.ts"]
+2025-11-06 09:23:05 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2025-11-06 09:23:13 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:13 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2025-11-06 09:23:13 - [32minfo[39m: [GrpcClient] Connecting bin session
+2025-11-06 09:23:15 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2025-11-06 09:23:15 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2025-11-06 09:23:15 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:15 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2025-11-06 09:23:15 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2025-11-06 09:23:15 - [32minfo[39m: [GrpcClient] Getting Playwright config
+2025-11-06 09:23:15 - [32minfo[39m: [GrpcClient] PlaywrightConfig request successful
+2025-11-06 09:23:15 - [32minfo[39m: Setting up TestInfo directory at C:\Users\sksusari\playwright-browserstac\log\.obs_test_details-default
+2025-11-06 09:23:15 - [32minfo[39m: [PlaywrightTestFramework] trackPlaywrightInstance: created instance for target=16852:0, state=TestFrameworkState.INIT_TEST
+2025-11-06 09:23:15 - [32minfo[39m: [PlaywrightTestFramework] trackPlaywrightInstance: saved instance contextId=435b58900cc978fe70b6404292be9f35d54f7cb343daf712540565c5c8ef956b target=16852:0
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] Connecting bin session
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] Getting Playwright config
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] PlaywrightConfig request successful
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 92886a18-7794-4aa2-8289-4eefd292f700
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2025-11-06 09:23:20 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2025-11-06 09:23:20 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2025-11-06 09:23:20 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=25580:0, state=AutomationFrameworkState.CREATE
+2025-11-06 09:23:20 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=f20f35b19003093c1ff68fbdf2da569c3b6bba72dc5182415f9823c924ae2b6d target=25580:0
+2025-11-06 09:23:22 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: instance already exists
+2025-11-06 09:23:22 - [32minfo[39m: [PlaywrightDriverModule] testId: f0fb90b98d497282ea2c-9b5a4a6497f039a79049
+2025-11-06 09:23:22 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: { uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12' }
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2025-11-06 09:23:22 - [32minfo[39m: getting screenshots results.
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2025-11-06 09:23:22 - [32minfo[39m: [BrowserstackCLI] stop: CLI stop triggered
+2025-11-06 09:23:22 - [32minfo[39m: [BrowserstackCLI] stop: CLI stop triggered
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] Stopping bin session
+2025-11-06 09:23:22 - [32minfo[39m: [GrpcClient] Stopping bin session
+2025-11-06 09:23:28 - [32minfo[39m: [GrpcClient] StopBinSession successful
+2025-11-06 09:23:28 - [32minfo[39m: [GrpcClient] StopBinSession successful
+2025-11-06 09:23:28 - [32minfo[39m: stop: stopBinSession build_link=https://automate.browserstack.com/dashboard/v2/builds/65c556e1670987d7aa3ba10b4c5d9511b5afd155 hashed_id=65c556e1670987d7aa3ba10b4c5d9511b5afd155 o11y_uuid=j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo
+2025-11-06 09:23:28 - [32minfo[39m: [BrowserstackCLI] Unconfiguring modules
+2025-11-06 09:23:28 - [32minfo[39m: [BrowserstackCLI] stop: channel closed
+2025-11-06 09:23:28 - [32minfo[39m: [BrowserstackCLI] Unconfiguring modules
+2025-11-06 09:23:28 - [32minfo[39m: [BrowserstackCLI] stop: channel closed
+2025-11-06 09:23:33 - [32minfo[39m: [BrowserstackCLI] stop: shutting down CLI
+2025-11-06 09:23:33 - [32minfo[39m: [BrowserstackCLI] stop: shutting down CLI
+2025-11-06 09:23:33 - [32minfo[39m: [BrowserstackCLI] stop: CLI process exited
+2025-11-06 09:23:33 - [32minfo[39m: [BrowserstackCLI] stop: CLI process exited
+2025-11-06 09:23:33 - [32minfo[39m: Visit https://automation.browserstack.com/builds/j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo to view build report, insights, and many more debugging information all at one place!
+
+2025-11-06 09:23:33 - [32minfo[39m: SDK run ended for id: 50c2af2c-9c12-4f5a-9dd9-5ca5dee75889, testhub id: j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo
+2025-11-06 09:23:33 - [32minfo[39m: SDK run ended for id: 50c2af2c-9c12-4f5a-9dd9-5ca5dee75889, testhub id: j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo
+2025-11-06 09:23:33 - [32minfo[39m: Deleting C:\Users\sksusari\playwright-browserstac\playwright-browserstack-sdk.config.ts
+2025-11-06 09:23:33 - [32minfo[39m: Deleting C:\Users\sksusari\playwright-browserstac\playwright-browserstack-sdk.config.ts
+2025-11-06 09:23:36 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-11-06 09:23:36 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-11-06 09:30:05 - [32minfo[39m: Creating configuration file...
+2025-11-06 09:30:05 - [32minfo[39m: Setup completed
+2025-12-31 10:24:54 - [32minfo[39m: Creating configuration file...
+2025-12-31 10:24:54 - [32minfo[39m: Setup completed
+2025-12-31 10:25:08 - [32minfo[39m: Reading configs from C:\Users\sksusari\playwright-browserstac\browserstack.yml
+2025-12-31 10:25:08 - [32minfo[39m: Log Directory has been set to C:\Users\sksusari\playwright-browserstac\log
+2025-12-31 10:25:08 - [32minfo[39m: Log Directory has been set to C:\Users\sksusari\playwright-browserstac\log
+2025-12-31 10:25:08 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test tests/NewCharge.spec.ts
+2025-12-31 10:25:08 - [32minfo[39m: SDK run started with id: 67f6503c-c32d-42d6-b61c-b164dc6ed312
+2025-12-31 10:25:09 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-12-31 10:25:25 - [32minfo[39m: Local binary started successfully
+2025-12-31 10:25:08 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test tests/NewCharge.spec.ts
+2025-12-31 10:25:08 - [32minfo[39m: SDK run started with id: 67f6503c-c32d-42d6-b61c-b164dc6ed312
+2025-12-31 10:25:09 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-12-31 10:25:25 - [32minfo[39m: Local binary started successfully
+2025-12-31 10:25:28 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-12-31 10:25:28 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-12-31 10:25:28 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-12-31 10:25:28 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-12-31 10:25:40 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\sksusari\.browserstack\cli/binary-win-x64.exe,sdk'
+2025-12-31 10:25:40 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\sksusari\.browserstack\cli/binary-win-x64.exe,sdk'
+2025-12-31 10:25:40 - [31merror[39m: [BrowserstackCLI] bootstrap: failed to bootstrap=Error: spawn EBUSY
+    at ChildProcess.spawn (node:internal/child_process:420:11)
+    at spawn (node:child_process:753:9)
+    at Object.cMvQd (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:11521)
+    at BrowserstackCLI.start (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:12340)
+    at async BrowserstackCLI.startMain (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:7358)
+    at async BrowserstackCLI.bootstrap (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:6795)
+    at async C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12041
+2025-12-31 10:25:40 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:25:40 - [31merror[39m: [BrowserstackCLI] bootstrap: failed to bootstrap=Error: spawn EBUSY
+    at ChildProcess.spawn (node:internal/child_process:420:11)
+    at spawn (node:child_process:753:9)
+    at Object.cMvQd (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:11521)
+    at BrowserstackCLI.start (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:12340)
+    at async BrowserstackCLI.startMain (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:7358)
+    at async BrowserstackCLI.bootstrap (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:6795)
+    at async C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12041
+2025-12-31 10:25:40 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:25:41 - [31merror[39m: ACCESSIBILITY Build creation failed
+2025-12-31 10:25:41 - [31merror[39m: ACCESSIBILITY Build creation failed
+2025-12-31 10:25:41 - [32minfo[39m: Testhub started with id: phqrfnr83aytkgrfpqeeptox3x4a1r2iq5vfi8f8
+2025-12-31 10:25:41 - [32minfo[39m: Testhub started with id: phqrfnr83aytkgrfpqeeptox3x4a1r2iq5vfi8f8
+2025-12-31 10:25:49 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-12-31 10:25:49 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-12-31 10:25:53 - [31merror[39m: [BrowserstackCLI] CLIUtils.setupCliPath returned null
+2025-12-31 10:25:53 - [31merror[39m: [BrowserstackCLI] bootstrap: failed to bootstrap=Error: Failed to get CLI binary path. CLI setup failed.
+    at BrowserstackCLI.start (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:12073)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at BrowserstackCLI.startMain (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:7358)
+    at BrowserstackCLI.bootstrap (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:6795)
+    at Object.modifyConfig [as _modifyPlaywright] (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\playwright\modifyPlaywrightConf.js:1:21445)
+    at loadConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:119:22)
+    at loadConfigFromFile (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:331:10)
+    at runTests (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\program.js:145:18)
+    at i.<anonymous> (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\program.js:64:7)
+2025-12-31 10:25:53 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:25:53 - [32minfo[39m: Setting up TestInfo directory at C:\Users\sksusari\playwright-browserstac\log\.obs_test_details-phqrfnr83aytkgrfpqeeptox3x4a1r2iq5vfi8f8
+2025-12-31 10:25:59 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-12-31 10:25:59 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-12-31 10:25:59 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2025-12-31 10:25:59 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-12-31 10:25:59 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-12-31 10:25:59 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\sksusari\.browserstack\cli\binary-win-x64.exe
+2025-12-31 10:26:01 - [31merror[39m: [BrowserstackCLI] CLIUtils.setupCliPath returned null
+2025-12-31 10:26:01 - [31merror[39m: [BrowserstackCLI] bootstrap: failed to bootstrap=Error: Failed to get CLI binary path. CLI setup failed.
+    at BrowserstackCLI.start (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:12073)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at BrowserstackCLI.startMain (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:7358)
+    at BrowserstackCLI.bootstrap (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:6795)
+    at Object.modifyConfig [as _modifyPlaywright] (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\playwright\modifyPlaywrightConf.js:1:21445)
+    at loadConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:119:22)
+    at deserializeConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:104:10)
+    at WorkerMain._loadIfNeeded (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\worker\workerMain.js:164:20)
+    at WorkerMain.runTestGroup (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\worker\workerMain.js:177:7)
+    at process.<anonymous> (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\process.js:65:22)
+2025-12-31 10:26:01 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:01 - [31merror[39m: [BrowserstackCLI] CLIUtils.setupCliPath returned null
+2025-12-31 10:26:01 - [31merror[39m: [BrowserstackCLI] CLIUtils.setupCliPath returned null
+2025-12-31 10:26:01 - [31merror[39m: [BrowserstackCLI] bootstrap: failed to bootstrap=Error: Failed to get CLI binary path. CLI setup failed.
+    at BrowserstackCLI.start (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:12073)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at BrowserstackCLI.startMain (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:7358)
+    at BrowserstackCLI.bootstrap (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:6795)
+    at Object.modifyConfig [as _modifyPlaywright] (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\playwright\modifyPlaywrightConf.js:1:21445)
+    at loadConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:119:22)
+    at deserializeConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:104:10)
+    at WorkerMain._loadIfNeeded (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\worker\workerMain.js:164:20)
+    at WorkerMain.runTestGroup (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\worker\workerMain.js:177:7)
+    at process.<anonymous> (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\process.js:65:22)
+2025-12-31 10:26:01 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:01 - [31merror[39m: [BrowserstackCLI] bootstrap: failed to bootstrap=Error: Failed to get CLI binary path. CLI setup failed.
+    at BrowserstackCLI.start (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:12073)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at BrowserstackCLI.startMain (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:7358)
+    at BrowserstackCLI.bootstrap (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:6795)
+    at Object.modifyConfig [as _modifyPlaywright] (C:\Users\sksusari\playwright-browserstac\node_modules\browserstack-node-sdk\src\bin\playwright\modifyPlaywrightConf.js:1:21445)
+    at loadConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:119:22)
+    at deserializeConfig (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\configLoader.js:104:10)
+    at WorkerMain._loadIfNeeded (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\worker\workerMain.js:164:20)
+    at WorkerMain.runTestGroup (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\worker\workerMain.js:177:7)
+    at process.<anonymous> (C:\Users\sksusari\playwright-browserstac\node_modules\playwright\lib\common\process.js:65:22)
+2025-12-31 10:26:01 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:07 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:07 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:07 - [32minfo[39m: Visit https://automation.browserstack.com/builds/phqrfnr83aytkgrfpqeeptox3x4a1r2iq5vfi8f8 to view build report, insights, and many more debugging information all at one place!
+
+2025-12-31 10:26:08 - [32minfo[39m: SDK run ended for id: 67f6503c-c32d-42d6-b61c-b164dc6ed312, testhub id: phqrfnr83aytkgrfpqeeptox3x4a1r2iq5vfi8f8
+2025-12-31 10:26:08 - [32minfo[39m: SDK run ended for id: 67f6503c-c32d-42d6-b61c-b164dc6ed312, testhub id: phqrfnr83aytkgrfpqeeptox3x4a1r2iq5vfi8f8
+2025-12-31 10:26:10 - [32minfo[39m: Deleting C:\Users\sksusari\playwright-browserstac\playwright-browserstack-sdk.config.ts
+2025-12-31 10:26:10 - [32minfo[39m: Deleting C:\Users\sksusari\playwright-browserstac\playwright-browserstack-sdk.config.ts
+2025-12-31 10:26:14 - [32minfo[39m: Local binary stopped
+2025-12-31 10:26:14 - [32minfo[39m: Local binary stopped
+2025-12-31 10:26:14 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:14 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-12-31 10:26:14 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-12-31 10:26:14 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.

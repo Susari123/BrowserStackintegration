@@ -41226,3 +41226,536 @@
 2025-11-06T03:48:44.356Z CLI info [TEST REPORTING AND ANALYTICS:module]  [souravkumarsusar_BDOMuI]  [0bq84nkztl6f94sbgbtjkznmu90vlsivs2wtbtyr]  [5db29fbd-014f-455f-a8d2-2dd5d4a75f0c]  Visit https://automation.browserstack.com/builds/0bq84nkztl6f94sbgbtjkznmu90vlsivs2wtbtyr to view build report, insights, and many more debugging information all at one place!
 2025-11-06T03:48:47.270Z CLI info  [souravkumarsusar_BDOMuI]  [0bq84nkztl6f94sbgbtjkznmu90vlsivs2wtbtyr]  [5db29fbd-014f-455f-a8d2-2dd5d4a75f0c]  [PRODUCTION] Making GET request to https://api.browserstack.com
 2025-11-06T03:48:47.743Z CLI info  [souravkumarsusar_BDOMuI]  [0bq84nkztl6f94sbgbtjkznmu90vlsivs2wtbtyr]  [5db29fbd-014f-455f-a8d2-2dd5d4a75f0c]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-11-06T03:53:04.727Z CLI info [main]     Server listening on port: 5400
+2025-11-06T03:53:04.830Z CLI info     Config : {"userName":"souravkumarsusar_BDOMuI","accessKey":"MA8VtsXVbi8oSyzjtqKQ","framework":"playwright","platforms":[{"os":"Windows","osVersion":"11","browserName":"chrome","browserVersion":"latest"}],"browserstackLocal":false,"buildName":"bstack-demo","buildIdentifier":"${BUILD_NUMBER}","projectName":"BrowserStack Sample","testObservability":true,"debug":true,"consoleLogs":"info","disableAutoCaptureLogs":true,"playwrightConfig":"./playwright.browserstack.config.ts"}
+2025-11-06T03:53:04.862Z CLI info [testhub:module]  [souravkumarsusar_BDOMuI]   [92886a18-7794-4aa2-8289-4eefd292f700]  Starting testhub from 3488:0
+2025-11-06T03:53:04.864Z CLI info  [souravkumarsusar_BDOMuI]   [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-11-06T03:53:05.943Z CLI info [testhub:module]  [souravkumarsusar_BDOMuI]   [92886a18-7794-4aa2-8289-4eefd292f700]  startBuild: response=j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo
+2025-11-06T03:53:05.946Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-11-06T03:53:13.295Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-11-06T03:53:14.212Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2025-11-06T03:53:15.116Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2025-11-06T03:53:16.158Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-11-06T03:53:20.583Z CLI info [testhub:request-queue-handler]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+    name: 'Billing - Generate Claim Flow',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  page\n' +
+        '}) => {\n' +
+        '  try {\n' +
+        '    var _encounterText$split$, _encounterText$split$2;\n' +
+        '    // ===================== LOGIN =====================\n' +
+        "    await _LoginHelper.LoginHelper.login(page, 'souravsusari311@gmail.com', 'Sourav@123');\n" +
+        `    // await expect(page.locator('h4:has-text("dashboard")')).toBeVisible();\n` +
+        "    console.log('✅ Dashboard is visible after login');\n" +
+        '    // ===================== BILLING PAGE =====================\n' +
+        `    const billingButton = page.locator("//span/ed-icon[@name = 'attach_money']");\n` +
+        '    await billingButton.click();\n' +
+        `    await (0, _test.expect)(page.locator('h4:has-text("billing")')).toBeVisible();\n` +
+        "    console.log('✅ Billing page is visible');\n" +
+        '    // ===================== NEW CHARGE =====================\n' +
+        `    const newChargeButton = page.locator("//form//div//sl-button[@id='tour-guide-billing-Step4']");\n` +
+        '    await newChargeButton.click();\n' +
+        `    await (0, _test.expect)(page.locator("//h6[contains(text(),'New Charge')]")).toBeVisible();\n` +
+        "    console.log('✅ New Charge drawer is visible');\n" +
+        '    // ===================== PATIENT DETAILS =====================\n' +
+        '    const patientNameInput = page.locator("//ed-drawer-body/div[1]/div[1]/div/type-ahead/div/input");\n' +
+        "    await patientNameInput.fill('Test Sourav');\n" +
+        '    await page.waitForTimeout(1000);\n' +
+        '    await page.click("//type-ahead/div/div/div"); // select patient from dropdown\n' +
+        "    console.log('✅ patient selected');\n" +
+        '    // ===================== ENCOUNTER SELECTION =====================\n' +
+        '    const encounterDropdown = page.locator("//app-encounter-selection/sl-dropdown");\n' +
+        '    await encounterDropdown.click();\n' +
+        '    const newEncounterOption = page.locator("//div/sl-button-group/sl-button[2]");\n' +
+        '    await newEncounterOption.click();\n' +
+        "    console.log('✅ New Encounter option selected');\n" +
+        '    // Provider selection\n' +
+        `    await page.locator("//div/ng-select[@placeholder='Select Provider']").click();\n` +
+        "    // await expect(page.getByRole('listbox', { name: 'Options List' })).toBeVisible();\n" +
+        "    console.log('✅ Provider dropdown clicked');\n" +
+        "    await page.getByRole('option', {\n" +
+        "      name: 'Robert WilliamsThree'\n" +
+        '    }).click();\n' +
+        "    // await expect(page.getByRole('button', { name: 'Clear all' })).toBeVisible();\n" +
+        "    console.log('✅ provider selected');\n" +
+        "    await page.locator('div').filter({\n" +
+        '      hasText: /^Select Location$/\n' +
+        '    }).first().click();\n' +
+        "    // await expect(page.getByRole('listbox', { name: 'Options List' })).toBeVisible();\n" +
+        "    console.log('✅ Location dropdown clicked');\n" +
+        "    await page.getByLabel('Options List').getByText('125TH ST. DENTAL GROUP, PLLC').click();\n" +
+        "    await page.locator('ng-select').filter({\n" +
+        "      hasText: 'Select Visit Type'\n" +
+        "    }).locator('span').first().click();\n" +
+        "    // await expect(page.getByRole('listbox', { name: 'Options List' })).toBeVisible();\n" +
+        "    console.log('✅ Visit Type dropdown clicked');\n" +
+        "    await page.getByRole('option', {\n" +
+        "      name: 'Behavioral Health Consultation'\n" +
+        '    }).click();\n' +
+        "    await page.locator('app-encounter-selection').getByRole('textbox').fill('2025-10-24');\n" +
+        "    await page.getByRole('button', {\n" +
+        "      name: 'Create Encounter'\n" +
+        '    }).click();\n' +
+        "    console.log('✅ Encounter created');\n" +
+        '    // Wait for encounter number\n' +
+        '    await page.waitForTimeout(2000); // wait for 2 seconds to ensure encounter is created\n' +
+        '    const encounterNumberElement = page.locator("//app-encounter-selection/sl-dropdown/div/div");\n' +
+        '    await (0, _test.expect)(encounterNumberElement).toBeVisible({\n' +
+        '      timeout: 20000\n' +
+        '    });\n' +
+        '    const encounterText = await encounterNumberElement.textContent();\n' +
+        "    const encounterNumber = (_encounterText$split$ = encounterText === null || encounterText === void 0 || (_encounterText$split$2 = encounterText.split('Encounter#: ')[1]) === null || _encounterText$split$2 === void 0 ? void 0 : _encounterText$split$2.trim()) !== null && _encounterText$split$ !== void 0 ? _encounterText$split$ : 'UNKNOWN';\n" +
+        '    console.log(`🆔 Encounter Number: ${encounterNumber}`);\n' +
+        '\n' +
+        '    // Click to open the ng-select dropdown\n' +
+        `    const payerSelect = page.locator("//ng-select[@formcontrolname='payer']");\n` +
+        '    await payerSelect.click();\n' +
+        "    console.log('✅ Payer dropdown clicked');\n" +
+        '    // Wait for dropdown options to be attached & visible\n' +
+        `    const primaryOption = page.locator("//span[contains(text(), 'Primary')]");\n` +
+        '    await primaryOption.waitFor({\n' +
+        "      state: 'visible',\n" +
+        '      timeout: 5000\n' +
+        '    });\n' +
+        '\n' +
+        "    // Click the 'Primary' option\n" +
+        '    await primaryOption.click();\n' +
+        "    console.log('✅ Payer selected as Primary');\n" +
+        '    // ===================== ICD & CPT DETAILS =====================\n' +
+        '    // Fill the ICD input\n' +
+        "    const icdInput = page.locator('//app-problem-search-panel/div/input');\n" +
+        "    await icdInput.fill('A00');\n" +
+        "    console.log('✅ ICD code entered');\n" +
+        '\n' +
+        '    // Locator for skeleton (loading placeholder)\n' +
+        "    const skeletonLoader = page.locator('//app-problem-search-panel//ed-skeleton');\n" +
+        '\n' +
+        '    // Locator for the first ICD suggestion\n' +
+        "    const firstOption = page.locator('//app-problem-search-panel/div[2]/div[1]');\n" +
+        '\n' +
+        '    // Retry logic in case the dropdown takes time\n' +
+        '    let suggestionVisible = false;\n' +
+        '    for (let i = 0; i < 3; i++) {\n' +
+        '      try {\n' +
+        '        // If skeleton appears, wait for it to disappear\n' +
+        '        const isSkeletonVisible = await skeletonLoader.isVisible();\n' +
+        '        if (isSkeletonVisible) {\n' +
+        "          console.log('⏳ Waiting for ICD loader (skeleton) to disappear...');\n" +
+        '          await skeletonLoader.waitFor({\n' +
+        "            state: 'hidden',\n" +
+        '            timeout: 5000\n' +
+        '          });\n' +
+        '        }\n' +
+        '\n' +
+        '        // Wait for suggestion to appear after loader\n' +
+        '        await firstOption.waitFor({\n' +
+        "          state: 'visible',\n" +
+        '          timeout: 3000\n' +
+        '        });\n' +
+        '        suggestionVisible = true;\n' +
+        "        console.log('✅ ICD suggestion list appeared');\n" +
+        '        break;\n' +
+        '      } catch {\n' +
+        '        console.log(`⚠️  Suggestion not visible yet, retrying (${i + 1}/3)...`);\n' +
+        '        await icdInput.click();\n' +
+        '        await page.waitForTimeout(500);\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    // Once visible, click the first option\n' +
+        '    if (suggestionVisible) {\n' +
+        '      await firstOption.scrollIntoViewIfNeeded();\n' +
+        '      await firstOption.click();\n' +
+        "      console.log('✅ ICD code selected');\n" +
+        '    } else {\n' +
+        "      throw new Error('❌ ICD suggestion list did not appear after retries.');\n" +
+        '    }\n' +
+        `    const cptInput = page.locator("//input[@formcontrolname='searchCpt']");\n` +
+        "    await cptInput.fill('99213');\n" +
+        '    await page.waitForTimeout(500);\n' +
+        `    await page.locator('(//div[@class="problemdd_in mb-sm ng-star-inserted"])[1]').click();\n` +
+        "    await page.keyboard.press('Enter');\n" +
+        '    await page.waitForTimeout(1000);\n' +
+        "    console.log('✅ CPT code selected');\n" +
+        '    // ===================== AMOUNT =====================\n' +
+        '    const amountInput = page.locator("//tbody//tr//td[8]//input");\n' +
+        "    await amountInput.fill('300');\n" +
+        "    console.log('✅ Amount entered');\n" +
+        '\n' +
+        '    // ===================== SUBMIT =====================\n' +
+        '    const submitButton = page.locator("//ed-drawer//ed-drawer-footer//sl-button[1]");\n' +
+        '    await submitButton.click();\n' +
+        "    console.log('✅ Submit button clicked');\n" +
+        '    // Wait for loader to disappear\n' +
+        `    await page.waitForSelector("//img[contains(@src, 'loader.svg')]", {\n` +
+        "      state: 'hidden'\n" +
+        '    });\n' +
+        "    console.log('✅ Loader disappeared, processing completed');\n" +
+        '    // ===================== VALIDATION =====================\n' +
+        '\n' +
+        "    await _BrowserStackHelper.BrowserStackHelper.markTestStatus(page, 'passed', 'Billing claim generated successfully');\n" +
+        '  } catch (err) {\n' +
+        "    await _BrowserStackHelper.BrowserStackHelper.markTestStatus(page, 'failed', `Test failed: ${err.message}`);\n" +
+        '    throw err;\n' +
+        '  }\n' +
+        '}'
+    },
+    identifier: 'Billing - Generate Claim Flow',
+    scope: 'Billing - Generate Claim Flow',
+    scopes: [],
+    custom_metadata: undefined,
+    file_name: 'tests\\NewCharge.spec.ts',
+    vc_filepath: 'tests\\NewCharge.spec.ts',
+    location: 'tests\\NewCharge.spec.ts',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-11-06T03:53:20.541Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: {
+      rerun_name: ' -latest:Windows 11-browserstack NewCharge.spec.ts Billing - Generate Claim Flow'
+    },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  }
+} to 3488:0
+2025-11-06T03:53:22.021Z CLI info [testhub:request-queue-handler]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+      name: 'Billing - Generate Claim Flow',
+      body: [Object],
+      identifier: 'Billing - Generate Claim Flow',
+      scope: 'Billing - Generate Claim Flow',
+      scopes: [],
+      custom_metadata: undefined,
+      file_name: 'tests\\NewCharge.spec.ts',
+      vc_filepath: 'tests\\NewCharge.spec.ts',
+      location: 'tests\\NewCharge.spec.ts',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-11-06T03:53:20.541Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    }
+  }
+] to 3488:0
+2025-11-06T03:53:22.022Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-11-06T03:53:22.149Z CLI info [testhub:request-queue-handler]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+    integrations: { browserstack: [Object] }
+  }
+} to 3488:0
+2025-11-06T03:53:22.168Z CLI info [TEST REPORTING AND ANALYTICS:node]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  onLogCreatedEvent: LogCreated promise={}
+2025-11-06T03:53:22.169Z CLI info [testhub:request-queue-handler]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.55.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2025-11-06T03:53:22.127Z',
+      uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+      kind: 'TEST_STEP',
+      message: 'Fixture "browser"',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.55.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2025-11-06T03:53:22.130Z',
+      uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+      kind: 'TEST_STEP',
+      message: 'Fixture "__browserstack_workerHook"',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12'
+    }
+  ]
+} to 3488:0
+2025-11-06T03:53:22.182Z CLI info [testhub:request-queue-handler]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+    name: 'Billing - Generate Claim Flow',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  page\n' +
+        '}) => {\n' +
+        '  try {\n' +
+        '    var _encounterText$split$, _encounterText$split$2;\n' +
+        '    // ===================== LOGIN =====================\n' +
+        "    await _LoginHelper.LoginHelper.login(page, 'souravsusari311@gmail.com', 'Sourav@123');\n" +
+        `    // await expect(page.locator('h4:has-text("dashboard")')).toBeVisible();\n` +
+        "    console.log('✅ Dashboard is visible after login');\n" +
+        '    // ===================== BILLING PAGE =====================\n' +
+        `    const billingButton = page.locator("//span/ed-icon[@name = 'attach_money']");\n` +
+        '    await billingButton.click();\n' +
+        `    await (0, _test.expect)(page.locator('h4:has-text("billing")')).toBeVisible();\n` +
+        "    console.log('✅ Billing page is visible');\n" +
+        '    // ===================== NEW CHARGE =====================\n' +
+        `    const newChargeButton = page.locator("//form//div//sl-button[@id='tour-guide-billing-Step4']");\n` +
+        '    await newChargeButton.click();\n' +
+        `    await (0, _test.expect)(page.locator("//h6[contains(text(),'New Charge')]")).toBeVisible();\n` +
+        "    console.log('✅ New Charge drawer is visible');\n" +
+        '    // ===================== PATIENT DETAILS =====================\n' +
+        '    const patientNameInput = page.locator("//ed-drawer-body/div[1]/div[1]/div/type-ahead/div/input");\n' +
+        "    await patientNameInput.fill('Test Sourav');\n" +
+        '    await page.waitForTimeout(1000);\n' +
+        '    await page.click("//type-ahead/div/div/div"); // select patient from dropdown\n' +
+        "    console.log('✅ patient selected');\n" +
+        '    // ===================== ENCOUNTER SELECTION =====================\n' +
+        '    const encounterDropdown = page.locator("//app-encounter-selection/sl-dropdown");\n' +
+        '    await encounterDropdown.click();\n' +
+        '    const newEncounterOption = page.locator("//div/sl-button-group/sl-button[2]");\n' +
+        '    await newEncounterOption.click();\n' +
+        "    console.log('✅ New Encounter option selected');\n" +
+        '    // Provider selection\n' +
+        `    await page.locator("//div/ng-select[@placeholder='Select Provider']").click();\n` +
+        "    // await expect(page.getByRole('listbox', { name: 'Options List' })).toBeVisible();\n" +
+        "    console.log('✅ Provider dropdown clicked');\n" +
+        "    await page.getByRole('option', {\n" +
+        "      name: 'Robert WilliamsThree'\n" +
+        '    }).click();\n' +
+        "    // await expect(page.getByRole('button', { name: 'Clear all' })).toBeVisible();\n" +
+        "    console.log('✅ provider selected');\n" +
+        "    await page.locator('div').filter({\n" +
+        '      hasText: /^Select Location$/\n' +
+        '    }).first().click();\n' +
+        "    // await expect(page.getByRole('listbox', { name: 'Options List' })).toBeVisible();\n" +
+        "    console.log('✅ Location dropdown clicked');\n" +
+        "    await page.getByLabel('Options List').getByText('125TH ST. DENTAL GROUP, PLLC').click();\n" +
+        "    await page.locator('ng-select').filter({\n" +
+        "      hasText: 'Select Visit Type'\n" +
+        "    }).locator('span').first().click();\n" +
+        "    // await expect(page.getByRole('listbox', { name: 'Options List' })).toBeVisible();\n" +
+        "    console.log('✅ Visit Type dropdown clicked');\n" +
+        "    await page.getByRole('option', {\n" +
+        "      name: 'Behavioral Health Consultation'\n" +
+        '    }).click();\n' +
+        "    await page.locator('app-encounter-selection').getByRole('textbox').fill('2025-10-24');\n" +
+        "    await page.getByRole('button', {\n" +
+        "      name: 'Create Encounter'\n" +
+        '    }).click();\n' +
+        "    console.log('✅ Encounter created');\n" +
+        '    // Wait for encounter number\n' +
+        '    await page.waitForTimeout(2000); // wait for 2 seconds to ensure encounter is created\n' +
+        '    const encounterNumberElement = page.locator("//app-encounter-selection/sl-dropdown/div/div");\n' +
+        '    await (0, _test.expect)(encounterNumberElement).toBeVisible({\n' +
+        '      timeout: 20000\n' +
+        '    });\n' +
+        '    const encounterText = await encounterNumberElement.textContent();\n' +
+        "    const encounterNumber = (_encounterText$split$ = encounterText === null || encounterText === void 0 || (_encounterText$split$2 = encounterText.split('Encounter#: ')[1]) === null || _encounterText$split$2 === void 0 ? void 0 : _encounterText$split$2.trim()) !== null && _encounterText$split$ !== void 0 ? _encounterText$split$ : 'UNKNOWN';\n" +
+        '    console.log(`🆔 Encounter Number: ${encounterNumber}`);\n' +
+        '\n' +
+        '    // Click to open the ng-select dropdown\n' +
+        `    const payerSelect = page.locator("//ng-select[@formcontrolname='payer']");\n` +
+        '    await payerSelect.click();\n' +
+        "    console.log('✅ Payer dropdown clicked');\n" +
+        '    // Wait for dropdown options to be attached & visible\n' +
+        `    const primaryOption = page.locator("//span[contains(text(), 'Primary')]");\n` +
+        '    await primaryOption.waitFor({\n' +
+        "      state: 'visible',\n" +
+        '      timeout: 5000\n' +
+        '    });\n' +
+        '\n' +
+        "    // Click the 'Primary' option\n" +
+        '    await primaryOption.click();\n' +
+        "    console.log('✅ Payer selected as Primary');\n" +
+        '    // ===================== ICD & CPT DETAILS =====================\n' +
+        '    // Fill the ICD input\n' +
+        "    const icdInput = page.locator('//app-problem-search-panel/div/input');\n" +
+        "    await icdInput.fill('A00');\n" +
+        "    console.log('✅ ICD code entered');\n" +
+        '\n' +
+        '    // Locator for skeleton (loading placeholder)\n' +
+        "    const skeletonLoader = page.locator('//app-problem-search-panel//ed-skeleton');\n" +
+        '\n' +
+        '    // Locator for the first ICD suggestion\n' +
+        "    const firstOption = page.locator('//app-problem-search-panel/div[2]/div[1]');\n" +
+        '\n' +
+        '    // Retry logic in case the dropdown takes time\n' +
+        '    let suggestionVisible = false;\n' +
+        '    for (let i = 0; i < 3; i++) {\n' +
+        '      try {\n' +
+        '        // If skeleton appears, wait for it to disappear\n' +
+        '        const isSkeletonVisible = await skeletonLoader.isVisible();\n' +
+        '        if (isSkeletonVisible) {\n' +
+        "          console.log('⏳ Waiting for ICD loader (skeleton) to disappear...');\n" +
+        '          await skeletonLoader.waitFor({\n' +
+        "            state: 'hidden',\n" +
+        '            timeout: 5000\n' +
+        '          });\n' +
+        '        }\n' +
+        '\n' +
+        '        // Wait for suggestion to appear after loader\n' +
+        '        await firstOption.waitFor({\n' +
+        "          state: 'visible',\n" +
+        '          timeout: 3000\n' +
+        '        });\n' +
+        '        suggestionVisible = true;\n' +
+        "        console.log('✅ ICD suggestion list appeared');\n" +
+        '        break;\n' +
+        '      } catch {\n' +
+        '        console.log(`⚠️  Suggestion not visible yet, retrying (${i + 1}/3)...`);\n' +
+        '        await icdInput.click();\n' +
+        '        await page.waitForTimeout(500);\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    // Once visible, click the first option\n' +
+        '    if (suggestionVisible) {\n' +
+        '      await firstOption.scrollIntoViewIfNeeded();\n' +
+        '      await firstOption.click();\n' +
+        "      console.log('✅ ICD code selected');\n" +
+        '    } else {\n' +
+        "      throw new Error('❌ ICD suggestion list did not appear after retries.');\n" +
+        '    }\n' +
+        `    const cptInput = page.locator("//input[@formcontrolname='searchCpt']");\n` +
+        "    await cptInput.fill('99213');\n" +
+        '    await page.waitForTimeout(500);\n' +
+        `    await page.locator('(//div[@class="problemdd_in mb-sm ng-star-inserted"])[1]').click();\n` +
+        "    await page.keyboard.press('Enter');\n" +
+        '    await page.waitForTimeout(1000);\n' +
+        "    console.log('✅ CPT code selected');\n" +
+        '    // ===================== AMOUNT =====================\n' +
+        '    const amountInput = page.locator("//tbody//tr//td[8]//input");\n' +
+        "    await amountInput.fill('300');\n" +
+        "    console.log('✅ Amount entered');\n" +
+        '\n' +
+        '    // ===================== SUBMIT =====================\n' +
+        '    const submitButton = page.locator("//ed-drawer//ed-drawer-footer//sl-button[1]");\n' +
+        '    await submitButton.click();\n' +
+        "    console.log('✅ Submit button clicked');\n" +
+        '    // Wait for loader to disappear\n' +
+        `    await page.waitForSelector("//img[contains(@src, 'loader.svg')]", {\n` +
+        "      state: 'hidden'\n" +
+        '    });\n' +
+        "    console.log('✅ Loader disappeared, processing completed');\n" +
+        '    // ===================== VALIDATION =====================\n' +
+        '\n' +
+        "    await _BrowserStackHelper.BrowserStackHelper.markTestStatus(page, 'passed', 'Billing claim generated successfully');\n" +
+        '  } catch (err) {\n' +
+        "    await _BrowserStackHelper.BrowserStackHelper.markTestStatus(page, 'failed', `Test failed: ${err.message}`);\n" +
+        '    throw err;\n' +
+        '  }\n' +
+        '}'
+    },
+    identifier: 'Billing - Generate Claim Flow',
+    scope: 'Billing - Generate Claim Flow',
+    scopes: [],
+    custom_metadata: {},
+    file_name: 'tests\\NewCharge.spec.ts',
+    vc_filepath: 'tests\\NewCharge.spec.ts',
+    location: 'tests\\NewCharge.spec.ts',
+    result: 'failed',
+    duration_in_ms: 74,
+    started_at: '2025-11-06T03:53:20.541Z',
+    finished_at: '2025-11-06T03:53:20.615Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: {
+      rerun_name: ' -latest:Windows 11-browserstack NewCharge.spec.ts Billing - Generate Claim Flow'
+    },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  }
+} to 3488:0
+2025-11-06T03:53:24.027Z CLI info [testhub:request-queue-handler]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+      integrations: [Object]
+    }
+  },
+  { event_type: 'LogCreated', logs: [ [Object], [Object] ] },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '6ba9ed06-9766-43f1-b21c-ee0c9fd95f12',
+      name: 'Billing - Generate Claim Flow',
+      body: [Object],
+      identifier: 'Billing - Generate Claim Flow',
+      scope: 'Billing - Generate Claim Flow',
+      scopes: [],
+      custom_metadata: {},
+      file_name: 'tests\\NewCharge.spec.ts',
+      vc_filepath: 'tests\\NewCharge.spec.ts',
+      location: 'tests\\NewCharge.spec.ts',
+      result: 'failed',
+      duration_in_ms: 74,
+      started_at: '2025-11-06T03:53:20.541Z',
+      finished_at: '2025-11-06T03:53:20.615Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    }
+  }
+] to 3488:0
+2025-11-06T03:53:24.031Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-11-06T03:53:24.976Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-11-06T03:53:25.802Z CLI info [testhub:module]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  stopBuild: j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo request={"finished_at":"2025-11-06T03:53:22.277Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2025-11-06T03:53:25.807Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-11-06T03:53:25.813Z CLI info [TEST REPORTING AND ANALYTICS:module]  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  Visit https://automation.browserstack.com/builds/j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo to view build report, insights, and many more debugging information all at one place!
+2025-11-06T03:53:26.527Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-11-06T03:53:26.868Z CLI info  [souravkumarsusar_BDOMuI]  [j8moe2lurw1e0a4rf805lqof9cw7basqgebnhklo]  [92886a18-7794-4aa2-8289-4eefd292f700]  [PRODUCTION] Making POST request to https://eds.browserstack.com
